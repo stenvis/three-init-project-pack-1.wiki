@@ -4,12 +4,12 @@
 ```mermaid
 flowchart LR
   subgraph AWS
-    direction BT
+    direction TB
     subgraph Base Server
         D[Node.js]
         end
     subgraph DB Server
-        direction TB
+        direction BT
         MySQL --> AdonisJS
     end
   end
