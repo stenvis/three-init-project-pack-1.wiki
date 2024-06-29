@@ -1,6 +1,5 @@
-**Cloud servers are used on AWS EC2**
-  
-Basic project architecture scheme:
+- **Cloud servers are used on AWS EC2**
+   - Basic project architecture scheme:
 
 ```mermaid
 flowchart LR
