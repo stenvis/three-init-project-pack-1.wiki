@@ -5,10 +5,10 @@
 flowchart LR
   subgraph AWS
     direction TB
-    subgraph Base Server
+    subgraph1 Base Server
         D[Node.js]
         end
-    subgraph DB Server
+    subgraph2 DB Server
         direction TB
         Adonis --> MySQL
     end
