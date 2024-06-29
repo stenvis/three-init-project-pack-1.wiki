@@ -7,4 +7,4 @@
 
    - **Database side:**
       - AdonisJS framework based on Node.js
-      - MySQL database
+      - pure MySQL database
