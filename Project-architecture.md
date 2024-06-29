@@ -6,9 +6,8 @@ flowchart LR
   subgraph AWS
     direction TB
     subgraph Base Server
-        direction RL
-        Node.js --> Custom
-    end
+        D[Node.js]
+        end
     subgraph DB Server
         direction BT
         i2 -->f2
