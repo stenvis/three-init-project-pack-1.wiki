@@ -5,7 +5,7 @@
 flowchart LR
   subgraph AWS
     direction TB
-    subgraph Base Server
+    subgraph s1
         D[Node.js]
     end
     subgraph DB Server
@@ -14,5 +14,5 @@ flowchart LR
     end
   end
 
-outside --> Base Server
+outside --> s1
 ```
