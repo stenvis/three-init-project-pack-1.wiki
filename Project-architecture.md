@@ -5,14 +5,14 @@
 flowchart LR
   subgraph AWS
     direction TB
-    subgraph s1
+    subgraph Base Server[id1]
         D[Node.js]
     end
     subgraph DB Server
         direction TB
-        Adonis --> MySQL
+        Adonis --> MySQL[id2]
     end
   end
 
-outside --> s1
+outside --> [id1]
 ```
