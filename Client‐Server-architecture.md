@@ -1,5 +1,6 @@
 - **Cloud servers are used on AWS EC2**
-   - Basic scheme of relations:
+
+Basic scheme of relations:
 
 ```mermaid
 flowchart LR
