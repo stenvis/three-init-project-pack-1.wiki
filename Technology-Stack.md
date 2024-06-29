@@ -7,18 +7,3 @@ Technology stack:
   
    - **Server side:**
       - Node.js environment is engine based on pure JavaScript executed on the server side
-   
-   
-
-      
-
-
-Basic project architecture (graph):
-
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
