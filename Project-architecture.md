@@ -3,7 +3,7 @@ Basic project architecture (graph):
 
 ```mermaid
 flowchart LR
-    id1((A-->B))
+    id1((test))
 
 graph TD;
     A-->B;
