@@ -1,4 +1,4 @@
-## Project Documentation **SolarView 3D Web Version**
+## Project Documentation for **SolarView 3D Web Version**
 
 Technology stack:
    Client side:
