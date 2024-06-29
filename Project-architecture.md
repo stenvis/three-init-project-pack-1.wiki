@@ -3,7 +3,7 @@ Basic project architecture scheme:
 
 ```mermaid
 flowchart LR
-  subgraph _TOP_
+  subgraph AWS
     direction TB
     subgraph B1
         direction RL
