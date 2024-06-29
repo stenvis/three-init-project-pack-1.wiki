@@ -5,11 +5,11 @@
 flowchart LR
   subgraph AWS
     direction TB
-    subgraph Main Server
+    subgraph Base Server
         direction RL
         i1 -->f1
     end
-    subgraph Database Server
+    subgraph DB Server
         direction BT
         i2 -->f2
     end
