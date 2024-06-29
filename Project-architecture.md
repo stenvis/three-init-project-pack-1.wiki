@@ -9,7 +9,7 @@ flowchart LR
         D[Node.js]
         end
     subgraph DB Server
-        direction BT
+        direction TB
         MySQL --> AdonisJS
     end
   end
