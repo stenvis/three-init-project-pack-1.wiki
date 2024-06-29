@@ -1,9 +1,9 @@
 
-Basic project architecture (graph):
+Basic project architecture scheme:
 
 ```mermaid
 flowchart LR
-  subgraph TOP
+  subgraph _TOP_
     direction TB
     subgraph B1
         direction RL
