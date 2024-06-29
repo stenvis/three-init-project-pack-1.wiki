@@ -13,4 +13,7 @@ flowchart LR
         Adonis --> MySQL
     end
   end
+
+%% Link *to* subgraph1: subgraph1 direction is maintained
+    outside --> subgraph1
 ```
