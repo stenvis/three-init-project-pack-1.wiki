@@ -11,7 +11,7 @@ flowchart LR
     end
     subgraph id2[DB Server]
         direction TB
-        Adonis --> MySQL
+        AdonisJS --> MySQL
     end
   end
 
