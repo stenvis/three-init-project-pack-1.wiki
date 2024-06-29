@@ -14,6 +14,6 @@ flowchart LR
     end
   end
 
-%% Link *to* subgraph1: subgraph1 direction is maintained
-    outside --> subgraph1
+%% Link *to* subgraph: subgraph1 direction is maintained
+    outside --> subgraph
 ```
