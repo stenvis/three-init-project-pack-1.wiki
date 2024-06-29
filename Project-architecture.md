@@ -14,5 +14,5 @@ flowchart LR
     end
   end
 
-outside --> AWS
+outside --> Base Server
 ```
