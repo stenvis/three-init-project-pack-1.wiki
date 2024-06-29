@@ -2,8 +2,11 @@
 
 Technology stack:
    - **Client side:**
-      - Main programming language is JavaScript, pure -> without any frameworks like React.js, Next.js and other
-      - 3D graphic library is Three.js based on pure JavaScript
+      - The main programming language is JavaScript (without any frameworks like React.js, Next.js, or others)
+      - The 3D graphics library used is Three.js, based on pure JavaScript
   
    - **Server side:**
-      - Node.js environment is engine based on pure JavaScript executed on the server side
+      - The Node.js environment, based on pure JavaScript
+
+   - **Database side:**
+      - The MySQL and Node.js evnironment
