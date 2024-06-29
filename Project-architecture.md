@@ -8,11 +8,12 @@ flowchart LR
     subgraph id1[Base Server]
         D[Node.js]
     end
-    subgraph DB Server
+    subgraph id2[DB Server]
         direction TB
         Adonis --> MySQL
     end
   end
 
 s1[Client side] --> id1
+s1[Client side] --> id2
 ```
