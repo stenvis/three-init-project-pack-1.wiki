@@ -14,5 +14,5 @@ flowchart LR
     end
   end
 
-outside --> subgraph
+%%outside --> subgraph
 ```
