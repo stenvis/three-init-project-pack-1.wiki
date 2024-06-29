@@ -6,4 +6,5 @@
       - The Node.js environment, based on pure JavaScript
 
    - **Database side:**
-      - The MySQL and Node.js evnironment
+      - The AdonisJS framework based on Node.js
+      - The MySQL database
