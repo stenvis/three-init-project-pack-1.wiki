@@ -7,13 +7,12 @@ flowchart LR
     direction TB
     subgraph1 Base Server
         D[Node.js]
-        end
+    end
     subgraph2 DB Server
         direction TB
         Adonis --> MySQL
     end
   end
 
-%% Link *to* subgraph: subgraph1 direction is maintained
-    outside --> subgraph
+outside --> subgraph
 ```
