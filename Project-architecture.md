@@ -15,5 +15,5 @@ flowchart LR
   end
 
 s1[Client side] --> id1
-s1[Client side] --> id2
+s1[Client side] ---> id2
 ```
