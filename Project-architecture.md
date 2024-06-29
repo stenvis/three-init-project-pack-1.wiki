@@ -1,3 +1,4 @@
+** Cloud servers are used on AWS EC2 **
 
 Basic project architecture scheme:
 
