@@ -10,7 +10,7 @@ flowchart LR
         end
     subgraph DB Server
         direction BT
-        MySQL <--- AdonisJS
+        MySQL <-- AdonisJS
     end
   end
 ```
