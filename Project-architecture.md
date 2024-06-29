@@ -14,5 +14,5 @@ flowchart LR
     end
   end
 
-outside --> id1
+Client side --> id1
 ```
