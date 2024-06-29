@@ -7,7 +7,7 @@ flowchart LR
     direction TB
     subgraph Base Server
         direction RL
-        i1 -->f1
+        Node.js --> Custom storage for Share
     end
     subgraph DB Server
         direction BT
