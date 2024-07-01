@@ -1,8 +1,8 @@
 
 ```mermaid
 
-   flowchart TB
-       subgraph TB Client
+   flowchart LR
+       subgraph Client
           assets
           css
           dependencies
