@@ -1,7 +1,6 @@
 - The **Client-Side** structure:
 
 ```mermaid
-
    flowchart LR
        subgraph Client
           assets
@@ -9,10 +8,21 @@
           dependencies
           js
        end
-   
 ```
 
 - **assets** is the base folder containing project assets such as images, fonts, models, textures
 - **css** is the base folder containing UI styles
 - **dependencies** is the base folder containing dependencies such as three.js library and relative files
-- **js** is the base folder containing project logic 
+- **js** is the base folder containing project logic
+
+```mermaid
+   flowchart LR
+       subgraph JS Folder
+          lib
+          load
+          state
+          storage
+          system
+          UI
+       end
+```
