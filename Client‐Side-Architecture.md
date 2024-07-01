@@ -2,9 +2,11 @@
 ```mermaid
 
    flowchart TB
-       assets
-       css
-       dependencies
-       js
+       subgraph one
+          assets
+          css
+          dependencies
+          js
+       end
    
 ```
