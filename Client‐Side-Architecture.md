@@ -29,6 +29,9 @@ The **JS folder** structure:
           system
           UI
        end
+```
+```mermaid
+   flowchart LR
        subgraph lib
           3D
           abstractions
