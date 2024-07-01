@@ -2,15 +2,15 @@
 ```mermaid
 
 flowchart LR
-    id1["assets"]
+    id1[assets]
 
 flowchart LR
-    id2["css"]
+    id2[css]
 
 flowchart LR
-    id3["dependencies"]
+    id3[dependencies]
 
 flowchart LR
-    id4["js"]
+    id4[js]
 
 ```
