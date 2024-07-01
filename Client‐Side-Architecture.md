@@ -1,3 +1,4 @@
+- The Client-Side structure:
 
 ```mermaid
 
