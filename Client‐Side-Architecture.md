@@ -29,4 +29,8 @@ The **JS folder** structure:
           system
           UI
        end
+       subgraph JS Folder
+          lib
+       end
 ```
+
