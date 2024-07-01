@@ -17,6 +17,8 @@
 
 ***
 
+The **JS folder** structure:
+
 ```mermaid
    flowchart LR
        subgraph JS Folder
