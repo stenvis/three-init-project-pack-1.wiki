@@ -1,7 +1,7 @@
 
 ```mermaid
 
-   flowchart LR
+   flowchart TB
        assets
        css
        dependencies
