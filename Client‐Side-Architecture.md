@@ -30,6 +30,19 @@ The **JS folder** structure:
           UI
        end
 ```
+
+lib
+
+
+
+
+
+
+
+
+
+
+
 ```mermaid
    flowchart LR
        subgraph lib
