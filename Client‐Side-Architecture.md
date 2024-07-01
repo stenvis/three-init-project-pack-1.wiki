@@ -29,8 +29,12 @@ The **JS folder** structure:
           system
           UI
        end
-       subgraph JS Folder
-          lib
+       subgraph lib
+          3D
+          abstractions
+          applied
+          browser
+          collection
        end
 ```
 
