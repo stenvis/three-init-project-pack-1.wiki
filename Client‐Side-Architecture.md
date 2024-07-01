@@ -1,4 +1,4 @@
-- The Client-Side structure:
+- The **Client-Side** structure:
 
 ```mermaid
 
@@ -13,6 +13,6 @@
 ```
 
 - **assets** is the base folder containing project assets such as images, fonts, models, textures
-- "css" is the base folder containing UI styles
-- "dependencies" is the base folder containing dependencies such as three.js library and relative files
-- "js" is the base folder containing project logic 
+- **css** is the base folder containing UI styles
+- **dependencies** is the base folder containing dependencies such as three.js library and relative files
+- **js** is the base folder containing project logic 
