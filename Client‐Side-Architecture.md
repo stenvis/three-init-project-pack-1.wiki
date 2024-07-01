@@ -2,7 +2,7 @@
 ```mermaid
 
    flowchart TB
-       subgraph one
+       subgraph TB Client
           assets
           css
           dependencies
