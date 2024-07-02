@@ -21,7 +21,7 @@
 
 ```mermaid
    flowchart LR
-       subgraph JS Folder
+       subgraph js folder
           lib
           load
           state
