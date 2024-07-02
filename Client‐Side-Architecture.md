@@ -33,7 +33,7 @@
 
 ***
 
-- subfolder **lib**:
+- Subfolder **lib**:
 
 ```mermaid
    flowchart LR
@@ -67,7 +67,7 @@
 
 ***
 
-- subfolder **load**:
+- Subfolder **load**:
 
 ```mermaid
    flowchart LR
