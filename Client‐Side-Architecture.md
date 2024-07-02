@@ -41,6 +41,13 @@
           applied
           browser
           collection
+          controls
+          db
+          helpers
+          init
+          loaders
+          resize
+          sorters
        end
 ```
 
