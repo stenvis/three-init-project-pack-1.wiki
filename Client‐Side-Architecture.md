@@ -51,3 +51,9 @@
        end
 ```
 
+- **3D** contains custom 3D abstractions: camera, materials, lighting, raycaster, scaler, etc.
+- **abstractions** contains custom scene-workspace abstractions: workspace, user, models, notes, restorer, etc.  
+- **applied** contains applied code for each module: algorithms, math, DOMs, etc.
+- **browser** contains applied code for the browser: post request, local storage, url parser.
+- **collection** contains scene collection abstraction for the scene items: models, textures, images, etc.
+- **controls** contains intermediate layers which includes enabling/disable/changing the state of a module. 
