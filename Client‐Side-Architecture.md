@@ -31,6 +31,8 @@
        end
 ```
 
+***
+
 - subfolder **lib**:
 
 ```mermaid
@@ -63,6 +65,7 @@
 - **loaders** contains custom additional layers for basic loaders.
 - **resize** contains global screen resize logic
 
+***
 
 - subfolder **load**:
 
