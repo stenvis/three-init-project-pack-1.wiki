@@ -31,7 +31,7 @@
        end
 ```
 
-- **lib** folder:
+- subfolder **lib**:
 
 ```mermaid
    flowchart LR
