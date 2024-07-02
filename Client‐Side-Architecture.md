@@ -57,3 +57,5 @@
 - **browser** contains applied code for the browser: post request, local storage, url parser.
 - **collection** contains scene collection abstraction for the scene items: models, textures, images, etc.
 - **controls** contains intermediate layers which includes enabling/disable/changing the state of a module. 
+- **db** contains the logic for database requests.
+- **helpers** contains reusables functions: math operations, DOMs opeartions, calculations, etc.
