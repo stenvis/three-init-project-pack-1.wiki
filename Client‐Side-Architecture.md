@@ -52,12 +52,25 @@
 ```
 
 - **3D** contains custom 3D abstractions: camera, materials, lighting, raycaster, scaler, etc.
-- **abstractions** contains custom scene-workspace abstractions: workspace, user, models, notes, restorer, etc.  
+- **abstractions** contains custom scene-workspace abstractions: workspace, user, models, notes, restorer, etc.
 - **applied** contains applied code for each module: algorithms, math, DOMs, etc.
 - **browser** contains applied code for the browser: post request, local storage, url parser.
 - **collection** contains scene collection abstraction for the scene items: models, textures, images, etc.
-- **controls** contains intermediate layers which includes enabling/disable/changing the state of a module. 
+- **controls** contains intermediate layers which includes enabling/disable/changing the state of a module.
 - **db** contains the logic for database requests.
 - **helpers** contains reusables functions: math operations, DOMs opeartions, calculations, etc.
 - **init** contains initialization logic for: models, menu sections.
-- *
+- **loaders** contains custom additional layers for basic loaders.
+- **resize** contains global screen resize logic
+
+
+- subfolder **load**:
+
+```mermaid
+   flowchart LR
+       subgraph lib
+          loaders
+          stages
+       end
+```
+
