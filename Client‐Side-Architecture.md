@@ -59,3 +59,5 @@
 - **controls** contains intermediate layers which includes enabling/disable/changing the state of a module. 
 - **db** contains the logic for database requests.
 - **helpers** contains reusables functions: math operations, DOMs opeartions, calculations, etc.
+- **init** contains initialization logic for: models, menu sections.
+- *
