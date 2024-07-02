@@ -17,7 +17,7 @@
 
 ***
 
-- **JS folder** structure:
+-- **JS folder** structure:
 
 ```mermaid
    flowchart LR
