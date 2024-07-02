@@ -86,12 +86,12 @@
 
 ```mermaid
    flowchart LR
-       subgraph load
+       subgraph state
           accessors
-          controllers
           export
+          state.js
        end
 ```
 
-- **loaders** contains loaders for each type of load: basic, share, restore, etc.
-- **stages** contains consistent module execution when all data is loaded.
+- **accessors** contains modules for setting/getting the current app state. 
+- **export** contains build logic for exporting the current app state further.
