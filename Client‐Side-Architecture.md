@@ -71,9 +71,27 @@
 
 ```mermaid
    flowchart LR
-       subgraph lib
+       subgraph load
           loaders
           stages
        end
 ```
 
+- **loaders** contains loaders for each type of load: basic, share, restore, etc.
+- **stages** contains consistent module execution when all data is loaded.
+
+***
+
+- Subfolder **state**:
+
+```mermaid
+   flowchart LR
+       subgraph load
+          accessors
+          controllers
+          export
+       end
+```
+
+- **loaders** contains loaders for each type of load: basic, share, restore, etc.
+- **stages** contains consistent module execution when all data is loaded.
