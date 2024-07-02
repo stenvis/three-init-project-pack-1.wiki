@@ -29,8 +29,6 @@
           system
           UI
        end
-
-       click lib "#lib_folder"
 ```
 
 - **lib** folder:
@@ -44,6 +42,5 @@
           browser
           collection
        end
-       id "lib_folder"
 ```
 
