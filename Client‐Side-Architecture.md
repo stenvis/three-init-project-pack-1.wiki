@@ -95,3 +95,4 @@
 
 - **accessors** contains modules for setting/getting the current app state. 
 - **export** contains build logic for exporting the current app state further.
+- **state.js** file which contains the global state structure of scenes.
