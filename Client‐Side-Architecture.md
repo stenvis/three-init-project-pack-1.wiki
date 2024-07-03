@@ -131,5 +131,24 @@
 
 - **init** contains the first files that are imported when app is started.
 - **presets.js** contains basic presets for system modules: camera, controls, lightings, etc.
-- **render.js** contains the render logic for the app. 
+- **render.js** contains the render logic for the app.
 - **system.js** contains system module initialization: camera, controls, lightings, etc.
+
+- Subfolder **UI**:
+
+```mermaid
+   flowchart LR
+       subgraph UI
+          auth
+          leftpanel
+          rightpanel
+          toppanel
+          workspace
+       end
+```
+
+- **auth** contains user logic: sign-in/out, registartion, authentication, etc.
+- **leftpanel** contains logic responsible for the leftpanel.
+- **rightpanel** contains logic responsible for the rightpanel. 
+- **toppanel** contains logic responsible for the toppanel.
+- **workspace** contains logic responsible for the workspace.
