@@ -111,7 +111,7 @@
        end
 ```
 
-- **assets**
-- **info**
-- **onload**
-- **dom.js**
+- **assets** contains descriptions for assets: materials, etc.
+- **info** contains descriptions for the models in the models menu.
+- **onload** contains descriptions for models loading: url, settings, additional data.
+- **dom.js** is a global file which include all DOM elements.
