@@ -129,4 +129,7 @@
        end
 ```
 
-- **init** contains first imported files
+- **init** contains the first files that are imported when app is started.
+- **presets.js** contains basic presets for system modules: camera, controls, lightings, etc.
+- **render.js** contains the render logic for the app. 
+- **system.js** contains system module initialization: camera, controls, lightings, etc.
