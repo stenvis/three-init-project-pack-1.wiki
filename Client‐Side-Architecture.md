@@ -31,6 +31,13 @@
        end
 ```
 
+- **lib** subfolder includes custom application modules.
+- **load** subfolder includes loaders and post-load stages.
+- **state** subfolder includes modules for dynamically adding/getting state from the running application.
+- **storage** subfolder includes custom data presets.
+- **system** subfolder includes initialization context and application render logic.
+- **UI** subfolder includes user interface events and handlers.
+
 ***
 
 - Subfolder **lib**:
