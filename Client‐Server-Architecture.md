@@ -15,6 +15,8 @@ flowchart LR
     end
   end
 
-s1[Client side] --> id1
-s1[Client side] -.-> id2
+subgraph id3[Client side]
+   s1[Three.js + JS] --> id1
+   s1[Three.js + JS] -.-> id2
+end
 ```
