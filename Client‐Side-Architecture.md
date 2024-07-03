@@ -115,3 +115,21 @@
 - **info** contains descriptions for the models in the models menu.
 - **onload** contains descriptions for models loading: url, settings, additional data.
 - **dom.js** is a global file which include all DOM elements.
+
+
+- Subfolder **system**:
+
+```mermaid
+   flowchart LR
+       subgraph system
+          init
+          presets.js
+          render.js
+          system.js
+       end
+```
+
+- **init** contains first imported files
+- **info** contains descriptions for the models in the models menu.
+- **onload** contains descriptions for models loading: url, settings, additional data.
+- **dom.js** is a global file which include all DOM elements.
