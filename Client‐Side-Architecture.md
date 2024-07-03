@@ -116,6 +116,7 @@
 - **onload** contains descriptions for models loading: url, settings, additional data.
 - **dom.js** is a global file which include all DOM elements.
 
+***
 
 - Subfolder **system**:
 
@@ -133,6 +134,8 @@
 - **presets.js** contains basic presets for system modules: camera, controls, lightings, etc.
 - **render.js** contains the render logic for the app.
 - **system.js** contains system module initialization: camera, controls, lightings, etc.
+
+***
 
 - Subfolder **UI**:
 
